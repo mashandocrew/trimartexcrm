@@ -20,7 +20,7 @@ Antes de proceder, corresponde una aclaración de transparencia, Sr.: he realiza
 | Sitio web | No posee |
 | Facebook | Sí posee (sin datos adicionales relevados aún) |
 | Ubicación | Mendoza, Argentina |
-| Rubro | Fabricación y venta de ropa de trabajo / uniformes personalizados (estampados y bordados) |
+| Rubro | Venta de ropa de trabajo y uniformes para empresas, entregados listos con el logo bordado o estampado. No fabrica, vende. Solo B2B. Entrega dentro de 15 días hábiles de confirmado el pedido |
 | Cartera actual | ~60 clientes activos |
 | Frecuencia de compra de la cartera | Variable: semanal, mensual, o 1-2 veces al año según el cliente |
 | Clientes "ancla" (compran todo el año) | **Cargo** y **Reme** (mencionados explícitamente por el Sr. como clientes que compran durante todo el año) |
@@ -128,7 +128,7 @@ Para poder ejecutar con precisión sobre todo lo anterior, quedan pendientes de 
 
 ## 8. Resumen ejecutivo (para referencia rápida)
 
-- **Cliente:** Trimartex — fabricante/vendedor de uniformes personalizados en Mendoza. Sin web, con Instagram y Facebook.
+- **Cliente:** Trimartex — vendedor de ropa de trabajo y uniformes personalizados para empresas en Mendoza. Sin web, con Instagram y Facebook.
 - **Mandato del Sr.:** 30 días de lead generation, sin presupuesto de pauta, 100% scraping + cold contacting asistido por Claude.
 - **Meta:** 100 leads calificados → cotizaciones del cliente → cierre esperado del 25%.
 - **Segmentos target:** seguridad, limpieza, gastronomía/cafés, clubes y deportivo (staff + merch).
